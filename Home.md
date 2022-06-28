@@ -4,6 +4,10 @@
 <details>
  <summary>Fase de oposición</summary>
 
+Primer ejercicio. De carácter teórico, escrito, obligatorio y eliminatorio. Consistirá en contestar un cuestionario-test sobre las materias del Programa detallado en el anexo II. Constará de 100 preguntas con cuatro respuestas alternativas de las cuales sólo una es la correcta.
+La duración del ejercicio será de 90 minutos. Se calificará de 0 a 60 puntos. Las preguntas acertadas se valorarán con 0,60 puntos; las preguntas no acertadas y aquellas que contengan respuestas múltiples descontarán 0,15 puntos; las preguntas no
+contestadas no serán puntuadas. La puntuación obtenida por cada aspirante se corresponderá con el número de respuestas acertadas, hecha la deducción de las no acertadas. El cuestionario propuesto por el Tribunal constará de 104 preguntas, siendo las 100 primeras ordinarias y evaluables y las cuatro últimas de reserva. En el caso en que, celebrado el examen, el Tribunal deba anular una o varias preguntas ordinarias, 
+
 1. La  Constitución  Española  de  1978. 
  Derechos  y  deberes  fundamentales.
  Su  garantía  y  suspensión.  La  Jefatura  del  Estado. 
