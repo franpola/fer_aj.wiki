@@ -1,8 +1,8 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg/300px-Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg.png)
-# Programa Oposición TAI
-# Temas Bloque 1
+![](https://icaburgos.com/wp-content/uploads/2020/04/ministerio_justicia4.jpg)
+# Programa Auxilio Judicial
+# Descripción del proceso selectivo
 <details>
- <summary>Organización  del Estado  y  Administración electrónica </summary>
+ <summary>Fase de oposición</summary>
 
 1. La  Constitución  Española  de  1978. 
  Derechos  y  deberes  fundamentales.
