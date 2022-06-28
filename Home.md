@@ -1,12 +1,16 @@
 ![](https://icaburgos.com/wp-content/uploads/2020/04/ministerio_justicia4.jpg)
 # Programa Auxilio Judicial
 # Descripción del proceso selectivo
-<details>
- <summary>Fase de oposición</summary>
 
-Primer ejercicio. De carácter teórico, escrito, obligatorio y eliminatorio. Consistirá en contestar un cuestionario-test sobre las materias del Programa detallado en el anexo II. Constará de 100 preguntas con cuatro respuestas alternativas de las cuales sólo una es la correcta.
-La duración del ejercicio será de 90 minutos. Se calificará de 0 a 60 puntos. Las preguntas acertadas se valorarán con 0,60 puntos; las preguntas no acertadas y aquellas que contengan respuestas múltiples descontarán 0,15 puntos; las preguntas no
-contestadas no serán puntuadas. La puntuación obtenida por cada aspirante se corresponderá con el número de respuestas acertadas, hecha la deducción de las no acertadas. El cuestionario propuesto por el Tribunal constará de 104 preguntas, siendo las 100 primeras ordinarias y evaluables y las cuatro últimas de reserva. En el caso en que, celebrado el examen, el Tribunal deba anular una o varias preguntas ordinarias, 
+**Primer ejercicio**. De carácter teórico, escrito, obligatorio y eliminatorio. Consistirá en contestar un cuestionario-test sobre las materias del Programa detallado en el anexo II. Constará de **100 preguntas** con cuatro respuestas alternativas de las cuales sólo una es la correcta.
+
+La duración del ejercicio será de **90 minutos**. Se calificará de **0 a 60 puntos**. Las preguntas **acertadas **se valorarán con **0,60 puntos**; las preguntas **no acertadas** y aquellas que contengan **respuestas múltiples** _descontarán 0,15 puntos_; las preguntas no contestadas no serán puntuadas.
+
+La puntuación obtenida por cada aspirante se corresponderá con el número de respuestas acertadas, hecha la deducción de las no acertadas. El cuestionario propuesto por el Tribunal constará de 104 preguntas, siendo las 100 primeras ordinarias y evaluables y las cuatro últimas de reserva. En el caso en que, celebrado el examen, el Tribunal deba anular una o varias preguntas ordinarias, establecerá en el mismo acuerdo, la sustitución, a efectos de su evaluación, de las anuladas por otras tantas de reserva, por su orden.
+
+1.2 Segundo ejercicio. De carácter práctico, escrito, obligatorio y eliminatorio. Consistirá en la contestación a un cuestionario-test de 40 preguntas, con 4 respuestas alternativas de las cuales sólo una es la correcta y referidas a 2 casos prácticos de diligencia judicial que serán propuestos por el Tribunal. La duración del ejercicio será de 60 minutos y se calificará de 0 a 40 puntos, a razón de 1 punto por pregunta acertada. Las preguntas no acertadas y aquellas que contengan respuestas múltiples descontarán 0,25 puntos y las no contestadas no serán puntuadas.
+
+El cuestionario propuesto por el Tribunal constará de 40 preguntas y 2 de reserva y, en caso de anulación de una de las ordinarias, el Tribunal en el acuerdo de anulación establecerá que puntúe la pregunta de reserva en lugar de la anulada
 
 1. La  Constitución  Española  de  1978. 
  Derechos  y  deberes  fundamentales.
