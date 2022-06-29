@@ -42,7 +42,7 @@ El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Mini
 Organización territorial del Estado en la Constitución. Las Comunidades Autónomas: Su constitución y competencias. Los Estatutos de Autonomía. La
 Administración Local. La provincia y el municipio.
 
-[Constitución Española en PDF](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf)
+[Constitución Española en PDF](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf) | [Regimen Local](https://github.com/franpola/fer_aj/blob/main/Regimen_Local_BOE-A-1985-5392-consolidado.pdf)
 
 ### Tema 5. 
 La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
