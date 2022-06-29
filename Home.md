@@ -37,6 +37,7 @@ Derecho de igualdad y no discriminación por razón de género: especial referen
 ### Tema 3. 
 El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Ministros. Organización administrativa española: Ministros, Secretarios de Estado, Subsecretarios y Directores Generales. La Administración periférica del Estado. Los Delegados de Gobierno en la Comunidad Autónoma y los Subdelegados de Gobierno.
 
+[Ley de Gobierno](https://github.com/franpola/fer_aj/blob/main/LG_BOE-A-1997-25336-consolidado.pdf)
 ### Tema 4. 
 Organización territorial del Estado en la Constitución. Las Comunidades Autónomas: Su constitución y competencias. Los Estatutos de Autonomía. La
 Administración Local. La provincia y el municipio.
