@@ -42,17 +42,25 @@ El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Mini
 Organización territorial del Estado en la Constitución. Las Comunidades Autónomas: Su constitución y competencias. Los Estatutos de Autonomía. La
 Administración Local. La provincia y el municipio.
 
-Tema 5. La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
+[Constitución Española en PDF](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf)
 
-Tema 6. El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
+### Tema 5. 
+La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
 
-Tema 7. Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
+### Tema 6. 
+El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
 
-Tema 8. Organización y competencia: Juzgados de Primera Instancia e Instrucción, Juzgados de lo Penal, Juzgados de lo Contencioso-Administrativo, Juzgados de lo Social, Juzgados de Vigilancia Penitenciaria, Juzgados de Menores, Juzgados Mercantiles y de Marca comunitaria de Alicante, Juzgados de Violencia sobre la mujer y Juzgados de Paz.
+### Tema 7. 
+Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
 
-Tema 9. La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de información, de atención y gestión, de identificación de actuaciones y funcionarios, derechos lingüísticos. Derechos frente a los profesionales que asisten y representan al ciudadano: Abogados, Procuradores, Graduados Sociales. El Derecho a la Justicia Gratuita.
+### Tema 8. 
+Organización y competencia: Juzgados de Primera Instancia e Instrucción, Juzgados de lo Penal, Juzgados de lo Contencioso-Administrativo, Juzgados de lo Social, Juzgados de Vigilancia Penitenciaria, Juzgados de Menores, Juzgados Mercantiles y de Marca comunitaria de Alicante, Juzgados de Violencia sobre la mujer y Juzgados de Paz.
 
-Tema 10. La modernización de la oficina judicial. La nueva oficina judicial: su regulación en la Ley Orgánica del Poder Judicial. La Administración de justicia y las nuevas tecnologías: Presentación de escritos y documentos por vía telemática. Concepto de expediente digital y firma digital. La Videoconferencia. Incidencia de la legislación de protección de datos en el uso de las aplicaciones informáticas.
+### Tema 9.
+ La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de información, de atención y gestión, de identificación de actuaciones y funcionarios, derechos lingüísticos. Derechos frente a los profesionales que asisten y representan al ciudadano: Abogados, Procuradores, Graduados Sociales. El Derecho a la Justicia Gratuita.
+
+### Tema 10. 
+La modernización de la oficina judicial. La nueva oficina judicial: su regulación en la Ley Orgánica del Poder Judicial. La Administración de justicia y las nuevas tecnologías: Presentación de escritos y documentos por vía telemática. Concepto de expediente digital y firma digital. La Videoconferencia. Incidencia de la legislación de protección de datos en el uso de las aplicaciones informáticas.
 
 Tema 11. El Letrado de la Administración de Justicia en la Ley Orgánica del Poder Judicial: funciones y competencias. Ordenación del cuerpo superior jurídico de Letrados  de la Administración de Justicia: Secretario de Gobierno y Secretarios Coordinadores.
 
