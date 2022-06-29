@@ -55,9 +55,11 @@ El Poder Judicial. El Consejo General del Poder Judicial: composición y funcion
 ### Tema 7. 
 Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
 
+[Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
 ### Tema 8. 
 Organización y competencia: Juzgados de Primera Instancia e Instrucción, Juzgados de lo Penal, Juzgados de lo Contencioso-Administrativo, Juzgados de lo Social, Juzgados de Vigilancia Penitenciaria, Juzgados de Menores, Juzgados Mercantiles y de Marca comunitaria de Alicante, Juzgados de Violencia sobre la mujer y Juzgados de Paz.
 
+[Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
 ### Tema 9.
  La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de información, de atención y gestión, de identificación de actuaciones y funcionarios, derechos lingüísticos. Derechos frente a los profesionales que asisten y representan al ciudadano: Abogados, Procuradores, Graduados Sociales. El Derecho a la Justicia Gratuita.
 
