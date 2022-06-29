@@ -47,9 +47,11 @@ Administración Local. La provincia y el municipio.
 ### Tema 5. 
 La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
 
+[Tratado de la Unión Europea](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf) | [Tratado del Funcionamiento de la Unión Europea](https://github.com/franpola/fer_aj/blob/main/CELEX_12016E_TXT_ES_TXT.pdf)
 ### Tema 6. 
 El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
 
+[Ministerio Fiscal.](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1982-837-consolidado.pdf) | [Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
 ### Tema 7. 
 Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
 
