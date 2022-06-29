@@ -22,42 +22,36 @@ De carácter práctico, escrito, obligatorio y eliminatorio. Consistirá en la c
 
 # Programa
 
+1. La Constitución española de 1978: Estructura y contenido. Las atribuciones de la Corona. Las Cortes Generales: Composición, atribuciones y funcionamiento. La elaboración de las leyes. El Tribunal Constitucional. Composición y funciones. [Constitución Española](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf)
 
-### Tema 1. 
-
-La Constitución española de 1978: Estructura y contenido. Las atribuciones de la Corona. Las Cortes Generales: Composición, atribuciones y funcionamiento. La elaboración de las leyes. El Tribunal Constitucional. Composición y funciones.
-
-[Constitución Española en PDF](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf)
-
-### Tema 2. 
-Derecho de igualdad y no discriminación por razón de género: especial referencia a la Ley Orgánica 3/2007, para la Igualdad Efectiva de Mujeres y Hombres. La Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género. Antecedentes. Objeto y principios rectores. Medidas de sensibilización, prevención y detección. Derechos de las mujeres víctimas de la violencia de género. Tutela institucional.
+2. Derecho de igualdad y no discriminación por razón de género: especial referencia a la Ley Orgánica 3/2007, para la Igualdad Efectiva de Mujeres y Hombres. La Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género. Antecedentes. Objeto y principios rectores. Medidas de sensibilización, prevención y detección. Derechos de las mujeres víctimas de la violencia de género. Tutela institucional.
 
 [Ley de Igualdad](https://github.com/franpola/fer_aj/blob/main/Igualdad_BOE-A-2007-6115-consolidado.pdf)
 
-### Tema 3. 
-El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Ministros. Organización administrativa española: Ministros, Secretarios de Estado, Subsecretarios y Directores Generales. La Administración periférica del Estado. Los Delegados de Gobierno en la Comunidad Autónoma y los Subdelegados de Gobierno.
+
+3. El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Ministros. Organización administrativa española: Ministros, Secretarios de Estado, Subsecretarios y Directores Generales. La Administración periférica del Estado. Los Delegados de Gobierno en la Comunidad Autónoma y los Subdelegados de Gobierno.
 
 [Ley de Gobierno](https://github.com/franpola/fer_aj/blob/main/LG_BOE-A-1997-25336-consolidado.pdf)
-### Tema 4. 
-Organización territorial del Estado en la Constitución. Las Comunidades Autónomas: Su constitución y competencias. Los Estatutos de Autonomía. La
+ 
+4. Organización territorial del Estado en la Constitución. Las Comunidades Autónomas: Su constitución y competencias. Los Estatutos de Autonomía. La
 Administración Local. La provincia y el municipio.
 
 [Constitución Española en PDF](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf) | [Regimen Local](https://github.com/franpola/fer_aj/blob/main/Regimen_Local_BOE-A-1985-5392-consolidado.pdf)
 
-### Tema 5. 
-La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
+ 
+5. La Unión Europea. Competencias de la Unión Europea. Instituciones y órganos de la Unión Europea: el Parlamento Europeo, el Consejo Europeo, el Consejo de Ministros de la Unión Europea, la Comisión Europea, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas.
 
 [Tratado de la Unión Europea](https://github.com/franpola/fer_aj/blob/main/CE_BOE-A-1978-31229-consolidado.pdf) | [Tratado del Funcionamiento de la Unión Europea](https://github.com/franpola/fer_aj/blob/main/CELEX_12016E_TXT_ES_TXT.pdf)
-### Tema 6. 
-El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
+
+6. El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. La jurisdicción: Jueces y Magistrados. La independencia judicial. El Ministerio Fiscal: Organización y funciones.
 
 [Ministerio Fiscal.](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1982-837-consolidado.pdf) | [Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
-### Tema 7. 
-Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
+
+7. Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales.
 
 [Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
-### Tema 8. 
-Organización y competencia: Juzgados de Primera Instancia e Instrucción, Juzgados de lo Penal, Juzgados de lo Contencioso-Administrativo, Juzgados de lo Social, Juzgados de Vigilancia Penitenciaria, Juzgados de Menores, Juzgados Mercantiles y de Marca comunitaria de Alicante, Juzgados de Violencia sobre la mujer y Juzgados de Paz.
+
+8. Organización y competencia: Juzgados de Primera Instancia e Instrucción, Juzgados de lo Penal, Juzgados de lo Contencioso-Administrativo, Juzgados de lo Social, Juzgados de Vigilancia Penitenciaria, Juzgados de Menores, Juzgados Mercantiles y de Marca comunitaria de Alicante, Juzgados de Violencia sobre la mujer y Juzgados de Paz.
 
 [Poder Judicial](https://github.com/franpola/fer_aj/blob/main/6_BOE-A-1985-12666-consolidado.pdf)
 ### Tema 9.
