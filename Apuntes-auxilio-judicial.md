@@ -1,5 +1,4 @@
 # Derecho procesal
 
 [UNED derecho procesal [Audios]](https://derechouned.com/multimedia/154-derecho-procesal)
-
-Pdf 100 páginas derecho procesal
+[PDF derecho procesal y civil ](https://github.com/franpola/fer_aj/blob/main/apuntes-procesal-civil.pdf)
